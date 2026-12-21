@@ -1,7 +1,11 @@
 # Furnished Farewell
 
 **Mishka Midsummer · The Sims 2 · v0.7.1**  
-**Programming languages** · C (C11) and inline x86 assembly for the ASI · Python for tests and tooling · Bash for builds
+**Programming languages** · [C (C11)](./furnished_farewell.c) and inline x86 assembly for the ASI · Python for tests and tooling · Bash for builds
+
+[English](#english) · [Deutsch](#deutsch)
+
+## English
 
 When the last household leaves an ordinary residential lot, decide whether the next family will find it furnished or empty. The usual move-out payment still applies.
 
@@ -16,9 +20,9 @@ When the last household leaves an ordinary residential lot, decide whether the n
 
 [Release notes](https://github.com/mishkamidsummer/FurnishedFarewell/releases/tag/v0.7.1) · [English INI](./MishkaMidsummer_FurnishedFarewell.ini) · [Source and offline tests](./FurnishedFarewell-0.7.1-Source.zip) · [SHA-256](./SHA256SUMS.txt)
 
-> **AI disclosure** · AI generated all mod-specific code, tests and documentation. Mishka Midsummer designed the concept and specified the features. The third-party library and font are credited separately.
->
-> **KI-Hinweis** · Der gesamte mod-spezifische Code, die Tests und die Dokumentation wurden mit KI erstellt. Konzept und Funktionsvorgaben stammen von Mishka Midsummer. Die verwendete Bibliothek und die Schrift sind separat ausgewiesen.
+<img src="./FurnishedFarewell-Classic.png" width="670" alt="Move-out dialog offering Keep furniture and Remove furniture">
+
+*Classic dialog preview. Closing the window keeps the furniture.*
 
 **Compatibility** · Mishka Midsummer reports that the mod works in game. Both editions passed the offline checks for this release. Back up your neighborhood before installing a new version.
 
@@ -39,6 +43,9 @@ Change one line in the English INI beside the ASI files and restart the game. Th
 Theme=Classic
 ```
 
+<details>
+<summary>Compare all four themes</summary>
+
 | `Classic` · original blue, default | `Starship` · dark |
 | :---: | :---: |
 | ![Classic blue dialog](./FurnishedFarewell-Classic.png) | ![Dark Starship dialog](./FurnishedFarewell-Starship.png) |
@@ -46,6 +53,8 @@ Theme=Classic
 | ![Light Clean dialog](./FurnishedFarewell-Clean.png) | ![Pink dialog](./FurnishedFarewell-Pink.png) |
 
 *Layout previews from the compiled dialogs. Windows rendering and scaling can vary in game.*
+
+</details>
 
 ## Moving out
 
@@ -69,3 +78,21 @@ This build keeps the move-out logic of 0.7.0. The EA and UC builds use separate 
 The themes use the mod’s own Windows controls and colors. They need no extra UI download. MinHook and HDE notices are embedded in every ASI and included in the source. Font provenance is recorded in `FONT_PROVENANCE.txt`. No game executable, capture or save file is included.
 
 Build with Zig 0.13.0 by running `bash build.sh` in the extracted source directory. The `out` folder contains one directory per edition. See `TESTING.md` for the offline tests, required local reference inputs and gameplay checklist.
+
+## Deutsch
+
+Wenn der letzte Haushalt aus einem normalen Wohngrundstück auszieht, entscheidest du, ob die Möbel im Haus bleiben. Die Auszahlung beim Auszug bleibt gleich. Schließt du das Fenster, bleiben die Möbel stehen. Beim nächsten vollständigen Auszug kannst du neu entscheiden. [Vorschau des Dialogs](./FurnishedFarewell-Classic.png)
+
+**Installation**
+
+1. Schließe das Spiel und sichere deine Nachbarschaft. Lade die [ZIP für deine Spielversion](#download--windows-x86) herunter. Unterstützt werden die Ultimate Collection und EA App / Origin Legacy. Steam Legacy wird nicht unterstützt.
+2. Entferne ältere Versionen von Furnished Farewell und andere Mods, die beim Auszug die Möbel erhalten. Behalte deine gespeicherten Entscheidungen für die einzelnen Grundstücke im Dokumente-Ordner.
+3. Entpacke die ASI und die INI in den Ordner deines ASI-Loaders. Die Dialoge folgen der Spielsprache.
+
+Unter `[UI]` in `MishkaMidsummer_FurnishedFarewell.ini` kannst du zwischen [vier Designs](#four-themes) wählen. Nach einem Neustart gilt das gewählte Design.
+
+---
+
+> **AI disclosure** · AI generated all mod-specific code, tests and documentation. Mishka Midsummer designed the concept and specified the features. The third-party library and font are credited separately.
+>
+> **KI-Hinweis** · Der gesamte mod-spezifische Code, die Tests und die Dokumentation wurden mit KI erstellt. Konzept und Funktionsvorgaben stammen von Mishka Midsummer. Die verwendete Bibliothek und die Schrift sind separat ausgewiesen.
